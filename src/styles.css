@@ -9,5 +9,13 @@ html, body {
 }
 
 body {
-    background-color: rebeccapurple;
+    /* background-color: rebeccapurple; */
+}
+
+#content {
+
+}
+
+img {
+    width: 500px;
 }

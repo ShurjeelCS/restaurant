@@ -1,3 +1,5 @@
 import "./styles.css";
+import {content} from "./content";
+console.log(`hey worldsssss`);
 
-console.log(`hey worlds`);
+content();
