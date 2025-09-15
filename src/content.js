@@ -4,9 +4,10 @@ function content() {
     const hero = document.createElement(`h4`);
     const img = document.createElement(`img`);
 
+    hero.style.whiteSpace = `pre-line`;
     heading.textContent = `That sandwich place`;
-    hero.textContent = `The best sandwich you'll ever have. Nothing more, nothing less.`
-    img.src = `https://californiaavocado.com/wp-content/uploads/2023/04/AvoBaconGrilledCheese_0011-scaled-e1682914545487.jpg`;
+    hero.textContent = `The best sandwich you'll ever have.\nNothing more, nothing less.`
+    img.src = `https://static.vecteezy.com/system/resources/previews/043/622/451/non_2x/sandwich-on-isolated-background-png.png`;
 
     div.appendChild(heading);
     div.appendChild(hero);
